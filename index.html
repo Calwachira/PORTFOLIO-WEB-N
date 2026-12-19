@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Caleb Wachira – Intern Data Analyst at KNBS & Software Engineering Student</title>
+<meta name="claude:search" content="Personal portfolio of Caleb Wachira, a 3rd-year software engineering student at Kirinyaga University in Kenya and intern data analyst at the Kenya National Bureau of Statistics (KNBS). One long page with a hero, about timeline, skill bars, project cards, highlights gallery, hackathon countdown, a contact form and Nova, a built-in chat assistant that answers questions about Caleb. Dark violet or cyan neon look with a light mode toggle.">
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Rajdhani:wght@600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+:root{--p:#8B2BE2;--pl:#A855F7;--pll:#C084FC;--glow:rgba(139,43,226,.45);--bg:#0A0A0F;--bg2:#0F0A1A;--card:rgba(139,43,226,.07);--bd:rgba(139,43,226,.25);--text:#F0E8FF;--dim:rgba(240,232,255,.66);--hd:#fff;--acid:#B4FF00;--nav:rgba(30,35,48,.96);color-scheme:dark;
+padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root[data-accent="cyan"]{--p:#00B8B8;--pl:#22D3EE;--pll:#00FFFF;--glow:rgba(0,255,255,.35);--card:rgba(0,255,255,.05);--bd:rgba(0,255,255,.2)}
+:root[data-mode="light"]{--bg:#F6F3FC;--bg2:#ECE6F8;--card:#fff;--text:#2a2140;--dim:#5b5373;--hd:#1d1530;--bd:rgba(139,43,226,.3);color-scheme:light}
+:root[data-mode="light"][data-accent="cyan"]{--bg:#F0FAFB;--bg2:#E0F3F5;--text:#12353a;--dim:#44666b;--hd:#0d2a2e;--bd:rgba(0,150,160,.35);--pll:#008A94}
+:root[data-mode="light"]{--pll:#7C22C8}
+html{scroll-behavior:smooth;scroll-padding-top:calc(76px + env(safe-area-inset-top,0px))}
+body{font-family:'Space Grotesk',system-ui,sans-serif;background:var(--bg);color:var(--text);line-height:1.6;overflow-x:hidden;transition:background .4s,color .4s}
+h1,h2,h3{color:var(--hd)}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline:3px solid var(--acid);outline-offset:3px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 24px}
+section{padding:96px 0;position:relative}
+.alt{background:var(--bg2)}
+.eyebrow{display:inline-block;padding:5px 14px;border-radius:100px;background:var(--card);border:1px solid var(--bd);color:var(--pll);font-size:11px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;margin-bottom:14px}
+.title{font:400 clamp(38px,6vw,64px)/1 'Bebas Neue',sans-serif;letter-spacing:2px;margin-bottom:12px}
+.title em{font-style:normal;color:var(--pll)}
+.lead{max-width:560px;color:var(--dim);margin-bottom:44px}
+/* loader */
+#loader{position:fixed;inset:0;z-index:9999;background:#0A0A0F;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:18px;animation:out .6s ease 1.5s forwards}
+#loader h1{font:400 5rem 'Bebas Neue',sans-serif;color:var(--acid);letter-spacing:6px;text-shadow:0 0 30px rgba(180,255,0,.5)}
+.spin{width:44px;height:44px;border:4px solid rgba(180,255,0,.2);border-top-color:var(--acid);border-radius:50%;animation:sp 1s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}@keyframes out{to{opacity:0;visibility:hidden}}
+/* nav */
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--nav);z-index:150}
+nav{position:fixed;top:0;left:0;right:0;z-index:100;padding-top:env(safe-area-inset-top,0px);background:var(--nav);backdrop-filter:blur(20px);border-bottom:1px solid rgba(180,255,0,.15)}
+.nin{max-width:1300px;margin:0 auto;height:68px;padding:0 28px;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;color:#E2E8F0;font-weight:600;font-size:14px;line-height:1.2}
+.mark{width:36px;height:36px;border-radius:8px;background:linear-gradient(135deg,#B4FF00,#7ACC00);color:#1E2330;font:400 17px 'Bebas Neue',sans-serif;display:flex;align-items:center;justify-content:center;box-shadow:0 0 14px rgba(180,255,0,.4)}
+.logo small{display:block;font-size:10px;color:#9AA5B8;letter-spacing:.8px;text-transform:uppercase;font-weight:400}
+.links{display:flex;gap:4px;list-style:none;align-items:center}
+.links a{color:#9AA5B8;text-decoration:none;font-size:13px;font-weight:500;padding:7px 14px;border-radius:6px;transition:.2s}
+.links a:hover,.links a.on{color:var(--acid);background:rgba(180,255,0,.15)}
+.tools{display:flex;align-items:center;gap:8px}
+.dot{width:26px;height:26px;border-radius:50%;border:2px solid transparent;cursor:pointer;transition:.25s}
+.dot:hover{transform:scale(1.15)}.dot.on{border-color:var(--acid);box-shadow:0 0 10px rgba(180,255,0,.5)}
+.dv{background:linear-gradient(135deg,#8B2BE2,#A855F7)}.dc{background:linear-gradient(135deg,#00FFFF,#22D3EE)}
+.ib{background:none;border:0;font-size:20px;cursor:pointer;color:#9AA5B8;transition:transform .3s}.ib:hover{transform:scale(1.15)}
+#burger{display:none}
+/* hero */
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 0 90px;overflow:hidden;background:radial-gradient(ellipse 120% 100% at 60% 0%,var(--glow),transparent 60%),var(--bg)}
+.blob{position:absolute;border-radius:50%;filter:blur(80px);pointer-events:none;width:520px;height:520px;top:-100px;right:-120px;background:radial-gradient(circle,var(--glow),transparent 70%);animation:fl 12s ease infinite}
+@keyframes fl{50%{transform:translateY(-18px)}}
+.hero .wrap{position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:8px;padding:7px 16px;border-radius:100px;background:var(--card);border:1px solid var(--bd);color:var(--pll);font-size:12px;font-weight:600;margin-bottom:28px}
+.badge i{width:7px;height:7px;border-radius:50%;background:#5EDA8A;box-shadow:0 0 8px #5EDA8A;animation:pr 2s ease infinite}
+@keyframes pr{50%{transform:scale(1.4)}}
+.name{font:400 clamp(72px,12vw,150px)/.9 'Bebas Neue',sans-serif;letter-spacing:2px}
+.name .a{color:var(--pll);text-shadow:0 0 40px var(--glow)}.name .b{color:var(--hd)}
+.name .c{color:transparent;-webkit-text-stroke:1.5px var(--bd)}
+.tag{margin-top:26px;font-size:clamp(15px,1.8vw,18px);color:var(--dim);max-width:520px}
+#typed{color:var(--pll);font-weight:600}.caret{animation:bl 1s step-end infinite}@keyframes bl{50%{opacity:0}}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:36px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:13px 30px;border-radius:50px;border:2px solid var(--p);background:linear-gradient(135deg,var(--p),var(--pl));color:#fff;font:600 14px 'Space Grotesk',sans-serif;text-decoration:none;cursor:pointer;position:relative;overflow:hidden;transition:.3s;box-shadow:0 6px 24px var(--glow)}
+.btn::before{content:"";position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.3),transparent);transition:left .5s}
+.btn:hover::before{left:100%}.btn:hover{transform:translateY(-3px);box-shadow:0 0 30px var(--glow)}
+.btn.ghost{background:transparent;color:var(--text);box-shadow:none;border-color:var(--bd)}
+.btn.ghost:hover{border-color:var(--pl);color:var(--pll)}
+:root[data-accent="cyan"]:not([data-mode="light"]) .btn:not(.ghost){color:#001;}
+.stats{display:flex;gap:16px;flex-wrap:wrap;margin-top:60px}
+.stat{background:var(--card);border:1px solid var(--bd);border-radius:16px;padding:16px 26px;min-width:140px;backdrop-filter:blur(8px)}
+.stat b{display:block;font:400 3rem/1 'Bebas Neue',sans-serif;color:var(--hd)}.stat b u{text-decoration:none;color:var(--pll)}
+.stat span{font-size:11px;letter-spacing:.5px;text-transform:uppercase;color:var(--dim)}
+.scroll{position:absolute;bottom:26px;left:50%;transform:translateX(-50%);width:22px;height:38px;border:1.5px solid var(--bd);border-radius:100px;display:flex;justify-content:center;padding-top:6px}
+.scroll i{width:4px;height:8px;border-radius:100px;background:var(--pl);animation:sd 1.8s ease infinite}
+@keyframes sd{80%{transform:translateY(12px);opacity:0}}
+/* marquee */
+.mq{overflow:hidden;padding:14px 0;background:var(--bg2);border-block:1px solid var(--bd)}
+.mt{display:flex;width:max-content;animation:mq 30s linear infinite}
+.mt span{padding:0 28px;font-size:12px;font-weight:600;white-space:nowrap;color:var(--dim)}.mt b{color:var(--pl);margin-right:8px}
+@keyframes mq{to{transform:translateX(-50%)}}
+/* cards */
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:28px}
+.card{background:var(--card);border:2px solid var(--bd);border-radius:16px;padding:30px 28px;position:relative;overflow:hidden;transition:all .35s}
+.card::before{content:"";position:absolute;top:0;left:-100%;width:100%;height:100%;background:linear-gradient(90deg,transparent,var(--glow),transparent);opacity:.25;transition:left .6s;pointer-events:none}
+.card:hover::before{left:100%}
+.card:hover{transform:translateY(-9px);border-color:var(--pl);box-shadow:0 18px 40px var(--glow)}
+.card h3{font:700 21px 'Rajdhani',sans-serif;letter-spacing:.5px;margin:12px 0 8px}
+.card p{font-size:14px;color:var(--dim)}
+.ic{width:50px;height:50px;border-radius:12px;background:var(--bd);display:flex;align-items:center;justify-content:center;font-size:24px}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tags span{font-size:12px;font-weight:600;padding:3px 12px;border-radius:20px;border:1px solid var(--bd);color:var(--pll)}
+.card a.more{display:inline-block;margin-top:18px;color:var(--pll);font-weight:600;font-size:13px;text-decoration:none}
+.card a.more:hover{color:var(--hd)}
+.st{position:absolute;top:18px;right:18px;font-size:11px;font-weight:700;padding:3px 12px;border-radius:20px}
+.prog{background:rgba(255,170,0,.15);color:#FFB020}.done{background:rgba(94,218,138,.15);color:#3FBF6C}
+.top{height:110px;margin:-30px -28px 18px;display:flex;align-items:center;justify-content:center;font-size:3.4rem;background:linear-gradient(135deg,var(--p),var(--bg2))}
+/* about */
+.ab{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+.facts{display:grid;gap:12px}
+.fact{display:flex;gap:14px;align-items:center;padding:14px 18px;border:1px solid var(--bd);border-radius:14px;background:var(--card);font-size:14px}
+.fact small{display:block;color:var(--dim);font-size:11px;text-transform:uppercase;letter-spacing:.6px}
+.tl{margin-top:52px;display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px}
+.tl .card{padding:24px}.tl b{font:400 34px 'Bebas Neue',sans-serif;color:var(--pll);letter-spacing:1px}
+/* skills */
+.sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}
+.sk .card{padding:22px 24px}
+.sh{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.sh strong{font:700 17px 'Rajdhani',sans-serif;color:var(--hd)}.sh small{display:block;color:var(--dim);font-size:12px}
+.pc{font:400 36px 'Bebas Neue',sans-serif;color:var(--pll)}
+.bar{height:7px;border-radius:7px;background:var(--bd);margin-top:12px;overflow:hidden}
+.bar i{display:block;height:100%;width:0;border-radius:7px;background:linear-gradient(90deg,var(--p),var(--pll));transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
+.learn{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:18px;margin-top:20px}
+.lc{text-align:center;padding:22px 10px;background:var(--card);border:1px solid var(--bd);border-radius:16px;animation:flt 3.4s ease-in-out infinite;font-weight:600}
+.lc:nth-child(2n){animation-delay:1s}.lc:nth-child(3n){animation-delay:2s}
+.lc div{font-size:2.2rem;margin-bottom:6px}
+@keyframes flt{50%{translate:0 -9px}}
+/* countdown */
+.cd{text-align:center;background:linear-gradient(135deg,#4B1595,var(--p),#C026D3);color:#fff}
+:root[data-accent="cyan"] .cd{background:linear-gradient(135deg,#064E5A,#0891B2,#22D3EE)}
+.cd .title{color:#fff}.cd .lead{margin:0 auto 32px;color:rgba(255,255,255,.85)}
+.tm{display:flex;justify-content:center;gap:20px;flex-wrap:wrap;margin-bottom:34px}
+.tb{background:rgba(255,255,255,.16);backdrop-filter:blur(10px);border:2px solid rgba(255,255,255,.3);border-radius:16px;padding:22px 18px;min-width:100px}
+.tb span{display:block;font:400 3.2rem/1.1 'Bebas Neue',sans-serif}.tb p{font-size:12px;letter-spacing:1.2px;text-transform:uppercase}
+.cd .btn{background:#fff;color:#4B1595;border-color:#fff;box-shadow:none}
+/* gallery */
+.gal{grid-template-columns:repeat(auto-fit,minmax(270px,1fr));gap:22px}
+.gi{position:relative;height:210px;border-radius:16px;overflow:hidden;border:2px solid var(--bd);display:flex;align-items:center;justify-content:center;font-size:4.2rem;cursor:pointer;background:linear-gradient(135deg,var(--p),#16102a)}
+.gi:nth-child(2n){background:linear-gradient(135deg,#1E2330,var(--p))}.gi:nth-child(3n){background:linear-gradient(135deg,#7ACC00,#1E2330)}
+.gi>span{transition:transform .4s}.gi:hover>span{transform:scale(1.25)}
+.ov{position:absolute;inset:auto 0 0 0;padding:18px;background:linear-gradient(transparent,rgba(10,10,15,.95));color:#fff;transform:translateY(100%);transition:transform .3s}
+.gi:hover .ov,.gi:focus-visible .ov{transform:none}.ov p{font:700 18px 'Rajdhani',sans-serif;letter-spacing:.6px}.ov small{opacity:.75}
+/* contact */
+.cg{display:grid;grid-template-columns:1fr 1.3fr;gap:32px;align-items:start}
+.ci{display:flex;gap:14px;align-items:center;margin-bottom:16px;font-size:14px}.ci a{color:var(--pll);text-decoration:none;font-weight:600}
+.ci small{display:block;color:var(--dim);font-size:11px;text-transform:uppercase}
+.quick{margin-top:22px;padding:16px;border-radius:12px;background:var(--bd);font-size:13px}
+.row{display:flex;gap:14px}.row>*{flex:1}
+.f{margin-bottom:16px}.f label{display:block;font-size:11px;font-weight:700;letter-spacing:.8px;text-transform:uppercase;margin-bottom:6px;color:var(--dim)}
+.f input,.f select,.f textarea{width:100%;padding:13px 16px;border-radius:10px;border:1.5px solid var(--bd);background:var(--bg);color:var(--text);font:14px 'Space Grotesk',sans-serif;transition:.25s}
+.f input:focus,.f select:focus,.f textarea:focus{border-color:var(--pl);box-shadow:0 0 12px var(--glow)}
+.f textarea{min-height:120px;resize:vertical}
+.err{display:none;color:#F87171;font-size:12px;font-weight:500;margin-top:5px}.f.bad .err{display:block}.f.bad input,.f.bad textarea{border-color:#F87171}
+.ok{display:none;margin-top:16px;padding:16px;border-radius:12px;background:linear-gradient(135deg,var(--p),var(--pl));color:#fff;font-weight:500}
+.ok.show{display:block;animation:pop .4s ease}@keyframes pop{from{transform:scale(.9);opacity:0}}
+/* footer */
+footer{padding:44px 0 24px;background:rgba(0,0,0,.35);border-top:1px solid var(--bd)}
+:root[data-mode="light"] footer{background:var(--bg2)}
+.fi{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:18px}
+.fi p{font-size:13px;color:var(--dim)}
+.soc{display:flex;gap:12px}
+.soc a{width:44px;height:44px;border-radius:50%;border:2px solid var(--bd);color:var(--pll);display:flex;align-items:center;justify-content:center;transition:.3s}
+.soc a:hover{background:var(--p);color:#fff;transform:translateY(-3px);box-shadow:0 10px 20px var(--glow)}
+.soc svg{width:20px;height:20px;fill:currentColor}
+/* reveal */
+.rv{opacity:0;transform:translateY(28px);transition:opacity .7s,transform .7s}.rv.in{opacity:1;transform:none}
+/* flashy extras */
+#bar{position:fixed;top:env(safe-area-inset-top,0px);left:0;height:3px;width:0;z-index:200;background:linear-gradient(90deg,var(--acid),var(--pl),var(--pll));box-shadow:0 0 10px var(--glow)}
+#pc{position:absolute;inset:0;width:100%;height:100%;z-index:0;pointer-events:none}
+#top{position:fixed;right:20px;bottom:calc(88px + env(safe-area-inset-bottom,0px));width:48px;height:48px;border-radius:50%;border:2px solid var(--acid);background:var(--nav);color:var(--acid);font-size:20px;cursor:pointer;z-index:120;opacity:0;visibility:hidden;transform:translateY(20px);transition:.3s}
+#top.show{opacity:1;visibility:visible;transform:none}#top:hover{background:var(--acid);color:#1E2330;box-shadow:0 0 20px rgba(180,255,0,.5)}
+nav.s{box-shadow:0 8px 30px rgba(0,0,0,.4)}
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:-20px 0 32px}
+.chip{padding:8px 20px;border-radius:50px;border:2px solid var(--bd);background:transparent;color:var(--text);font:600 13px 'Space Grotesk',sans-serif;cursor:pointer;transition:.25s}
+.chip:hover{border-color:var(--pl)}.chip.on{background:var(--p);border-color:var(--p);color:#fff;box-shadow:0 4px 16px var(--glow)}
+.card.hide{display:none}
+@keyframes cin{from{opacity:0;transform:scale(.92) translateY(16px)}}
+.card.pop{animation:cin .5s ease both}
+.rv.in .grid>*{animation:cin .6s ease both}
+.rv.in .grid>:nth-child(2){animation-delay:.12s}.rv.in .grid>:nth-child(3){animation-delay:.24s}.rv.in .grid>:nth-child(4){animation-delay:.36s}.rv.in .grid>:nth-child(5){animation-delay:.48s}.rv.in .grid>:nth-child(n+6){animation-delay:.6s}
+.tilt{transition:transform .12s ease-out,border-color .35s,box-shadow .35s}
+.rip{position:absolute;border-radius:50%;background:rgba(255,255,255,.45);transform:scale(0);animation:rp .6s linear;pointer-events:none}@keyframes rp{to{transform:scale(4);opacity:0}}
+.mo{position:fixed;inset:0;z-index:9000;background:rgba(0,0,0,.65);backdrop-filter:blur(6px);display:none;align-items:center;justify-content:center;padding:20px}
+.mo.show{display:flex}
+.box{max-width:440px;width:100%;text-align:center;padding:44px 34px;border-radius:22px;background:linear-gradient(135deg,var(--p),#C026D3);color:#fff;box-shadow:0 20px 60px rgba(0,0,0,.5);animation:si .5s cubic-bezier(.2,1.2,.4,1)}
+@keyframes si{from{transform:translateY(-40px) scale(.9);opacity:0}}
+.box h3{color:#fff;font:400 40px 'Bebas Neue',sans-serif;letter-spacing:2px;margin-bottom:8px}
+.box .big{font-size:4rem;line-height:1.1;margin-bottom:6px}
+.box button{margin-top:22px;padding:12px 32px;border:0;border-radius:50px;background:#fff;color:#4B1595;font:700 14px 'Space Grotesk',sans-serif;cursor:pointer}
+.cnf{position:fixed;top:-16px;width:10px;height:14px;z-index:9100;pointer-events:none;animation:cfd linear forwards}
+@keyframes cfd{to{transform:translateY(110vh) rotate(720deg);opacity:.8}}
+/* cursor (mouse only) */
+#cur,#ring{display:none}
+@media(hover:hover) and (pointer:fine){body{cursor:none}a,button,select{cursor:none!important}
+#cur,#ring{display:block;position:fixed;pointer-events:none;z-index:9998;border-radius:50%;transform:translate(-50%,-50%)}
+#cur{width:10px;height:10px;background:var(--pl);box-shadow:0 0 12px var(--glow)}#ring{width:36px;height:36px;border:1.5px solid var(--bd);transition:width .2s,height .2s}
+body.hov #ring{width:54px;height:54px}}
+@media(max-width:860px){
+.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:var(--nav);padding:10px 20px 20px;border-bottom:1px solid rgba(180,255,0,.15)}
+.links.open{display:flex}.links a{display:block;padding:12px 14px;font-size:16px}#burger{display:block}
+.nin{padding:0 18px}.ab,.cg{grid-template-columns:1fr}.row{flex-direction:column;gap:0}
+section{padding:70px 0}.tb{min-width:76px;padding:16px 8px}.tb span{font-size:2.3rem}.tm{gap:10px}.logo small{display:none}}
+
+/* Nova assistant */
+.nv-av{width:38px;height:38px;flex:none;border-radius:50%;background:linear-gradient(135deg,#B4FF00,#7ACC00);color:#1E2330;font:400 21px 'Bebas Neue',sans-serif;display:flex;align-items:center;justify-content:center;box-shadow:0 0 14px rgba(180,255,0,.4)}
+#nv-l{position:fixed;right:20px;bottom:calc(20px + env(safe-area-inset-bottom,0px));width:58px;height:58px;border-radius:50%;border:2px solid var(--acid);background:var(--nav);z-index:140;display:flex;align-items:center;justify-content:center;cursor:pointer;transition:transform .25s,box-shadow .25s}
+#nv-l:hover{transform:scale(1.08);box-shadow:0 0 24px rgba(180,255,0,.5)}
+#nv-l .nv-av{width:42px;height:42px}
+#nv-l::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--acid);opacity:0;animation:nvp 2.6s ease-out infinite;pointer-events:none}
+@keyframes nvp{from{transform:scale(.85);opacity:.7}to{transform:scale(1.35);opacity:0}}
+#nv-t{position:fixed;right:90px;bottom:calc(28px + env(safe-area-inset-bottom,0px));max-width:220px;z-index:140;padding:10px 14px;border-radius:14px 14px 4px 14px;background:var(--nav);color:#E2E8F0;border:1px solid rgba(180,255,0,.35);font-size:13px;line-height:1.4;box-shadow:0 8px 24px rgba(0,0,0,.35);animation:cin .5s ease both}
+#nv-t[hidden]{display:none}
+#nv-p{position:fixed;right:20px;bottom:calc(88px + env(safe-area-inset-bottom,0px));width:min(390px,calc(100vw - 24px));height:min(560px,calc(100vh - 190px));height:min(560px,calc(100dvh - 190px));z-index:135;display:flex;flex-direction:column;border-radius:20px;overflow:hidden;background:var(--bg2);border:2px solid var(--bd);box-shadow:0 24px 70px rgba(0,0,0,.5),0 0 40px var(--glow);animation:cin .35s ease both}
+#nv-p[hidden]{display:none}
+.nv-h{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--nav);color:#E2E8F0;border-bottom:1px solid rgba(180,255,0,.2)}
+.nv-h strong{display:block;font:700 18px 'Rajdhani',sans-serif;letter-spacing:.6px;line-height:1.1}
+.nv-h small{display:flex;align-items:center;gap:6px;font-size:11px;color:#9AA5B8}
+.nv-h small i{width:7px;height:7px;border-radius:50%;background:#5EDA8A;box-shadow:0 0 8px #5EDA8A}
+.nv-h div{flex:1;min-width:0}
+#nv-x{background:none;border:0;color:#9AA5B8;font-size:18px;width:36px;height:36px;border-radius:8px;cursor:pointer;transition:.2s}
+#nv-x:hover{color:var(--acid);background:rgba(180,255,0,.15)}
+#nv-m{flex:1;overflow-y:auto;padding:16px;display:flex;flex-direction:column;gap:10px;scroll-behavior:smooth}
+.nv-b{max-width:86%;padding:10px 14px;border-radius:16px;font-size:14px;line-height:1.5;overflow-wrap:anywhere;animation:cin .3s ease both}
+.nv-b.n{align-self:flex-start;background:var(--card);border:1px solid var(--bd);color:var(--text);border-bottom-left-radius:4px}
+.nv-b.u{align-self:flex-end;background:linear-gradient(135deg,var(--p),var(--pl));color:#fff;border-bottom-right-radius:4px}
+:root[data-accent="cyan"] .nv-b.u,:root[data-accent="cyan"] #nv-f button{color:#001}
+.nv-b b{color:var(--hd)}.nv-b.u b{color:inherit}
+.nv-b a{color:var(--pll);font-weight:600}
+.nv-b ul{margin:6px 0 0 18px}.nv-b li{margin:2px 0}
+.nv-b.typing{display:flex;gap:5px;padding:14px 16px}
+.nv-b.typing span{width:7px;height:7px;border-radius:50%;background:var(--pl);animation:nvd 1s ease-in-out infinite}
+.nv-b.typing span:nth-child(2){animation-delay:.15s}.nv-b.typing span:nth-child(3){animation-delay:.3s}
+@keyframes nvd{40%{transform:translateY(-5px);opacity:.5}}
+#nv-c{display:flex;gap:8px;padding:4px 16px 12px;overflow-x:auto;scrollbar-width:thin}
+.nv-chip{flex:none;padding:7px 14px;border-radius:50px;border:1.5px solid var(--bd);background:transparent;color:var(--text);font:600 12px 'Space Grotesk',sans-serif;cursor:pointer;transition:.2s;white-space:nowrap}
+.nv-chip:hover{border-color:var(--pl);color:var(--pll)}
+#nv-f{display:flex;gap:8px;padding:12px 14px;border-top:1px solid var(--bd);background:var(--bg2)}
+#nv-f input{flex:1;min-width:0;padding:11px 14px;border-radius:50px;border:1.5px solid var(--bd);background:var(--bg);color:var(--text);font:14px 'Space Grotesk',sans-serif}
+#nv-f input:focus{border-color:var(--pl);box-shadow:0 0 12px var(--glow)}
+#nv-f button{width:44px;height:44px;flex:none;border:0;border-radius:50%;background:linear-gradient(135deg,var(--p),var(--pl));color:#fff;font-size:16px;cursor:pointer;transition:.25s}
+#nv-f button:hover{transform:scale(1.08);box-shadow:0 0 16px var(--glow)}
+@media(max-width:540px){#nv-p{right:12px;left:12px;width:auto;bottom:calc(86px + env(safe-area-inset-bottom,0px))}#nv-t{right:84px;max-width:180px}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}#loader{display:none}.rv{opacity:1;transform:none}html{scroll-behavior:auto}.bar i{width:var(--w)}}
+</style>
+</head>
+<body>
+<div id="cur"></div><div id="ring"></div>
+<div id="bar"></div>
+<button id="top" aria-label="Back to top">↑</button>
+<div class="mo" id="mo" role="dialog" aria-modal="true"><div class="box" id="box"></div></div>
+<div id="loader"><h1>CW</h1><div class="spin"></div></div>
+
+<nav><div class="nin">
+<a href="#home" class="logo"><div class="mark">CW</div><div>Caleb Wachira<small>Intern Data Analyst</small></div></a>
+<ul class="links" id="links">
+<li><a href="#home">Home</a></li><li><a href="#about">About</a></li><li><a href="#skills">Skills</a></li><li><a href="#projects">Projects</a></li><li><a href="#highlights">Highlights</a></li><li><a href="#contact">Contact</a></li>
+</ul>
+<div class="tools">
+<button class="dot dv on" data-accent="violet" title="Electric Violet" aria-label="Violet theme"></button>
+<button class="dot dc" data-accent="cyan" title="Neon Cyan" aria-label="Cyan theme"></button>
+<button class="ib" id="mode" aria-label="Toggle light and dark mode">☀️</button>
+<button class="ib" id="burger" aria-label="Open menu">☰</button>
+</div></div></nav>
+
+<main>
+<section id="home" class="hero">
+<canvas id="pc" aria-hidden="true"></canvas>
+<div class="blob"></div>
+<div class="wrap">
+<div class="badge"><i></i>Intern Data Analyst @ KNBS · open to collaborations</div>
+<h1 class="name"><span class="a">Caleb</span><br><span class="b">Wachira</span></h1>
+<p class="tag"><span id="typed">Intern Data Analyst</span><span class="caret">|</span> – 3rd-year Software Engineering student at Kirinyaga University, interning at KNBS, building AI-powered solutions and competing in hackathons.</p>
+<div class="ctas"><a href="#projects" class="btn">View my work</a><a href="#contact" class="btn ghost">Get in touch</a><a href="#about" class="btn ghost">About me</a></div>
+<div class="stats">
+<div class="stat"><b data-n="8">0</b><span>Technical skills</span></div>
+<div class="stat"><b data-n="1" data-plain>0</b><span>Certification</span></div>
+<div class="stat"><b data-n="4">0</b><span>Projects built</span></div>
+<div class="stat"><b data-n="1" data-plain>0</b><span>KNBS internship</span></div>
+</div></div>
+<div class="scroll" aria-hidden="true"><i></i></div>
+</section>
+
+<div class="mq"><div class="mt" id="mt"></div></div>
+
+<section id="what"><div class="wrap rv">
+<span class="eyebrow">What I do</span>
+<h2 class="title">Built for the <em>AI-first world.</em></h2>
+<div class="grid">
+<div class="card"><div class="ic">🤖</div><h3>AI solutions</h3><p>Intelligent apps with LLM APIs, machine learning models and data pipelines that solve real problems.</p><a class="more" href="#projects">Explore projects →</a></div>
+<div class="card"><div class="ic">📊</div><h3>Data analysis</h3><p>Raw data turned into clear insights with Python, SQL and visualisation tools, now put to work as an intern data analyst at KNBS.</p><a class="more" href="#skills">View skills →</a></div>
+<div class="card"><div class="ic">🔐</div><h3>Cybersecurity</h3><p>Cisco-certified basics in network security, threats, encryption and firewalls.</p><a class="more" href="#about">My journey →</a></div>
+</div></div></section>
+
+<section id="about" class="alt"><div class="wrap rv">
+<span class="eyebrow">About me</span>
+<h2 class="title">Building the future, <em>one line at a time.</em></h2>
+<div class="ab">
+<p class="lead" style="margin:0;max-width:none">I’m a 3rd-year Software Engineering student at Kirinyaga University, Kenya, and I’m currently an Intern Data Analyst at the Kenya National Bureau of Statistics (KNBS). I work where AI, data science and software engineering meet. My mission is to build technology that lifts up Africa and the world.
+<br><br><a class="btn" href="mailto:wachiracaleb908@gmail.com">Email me</a> &nbsp;<a class="btn ghost" href="https://github.com/Calwachira" target="_blank" rel="noopener">GitHub ↗</a></p>
+<div class="facts">
+<div class="fact"><span>🎓</span><div><small>Degree</small>BSc. Software Engineering</div></div>
+<div class="fact"><span>🏫</span><div><small>University</small>Kirinyaga University, Kenya</div></div>
+<div class="fact"><span>📅</span><div><small>Year</small>3rd year (2023 – present)</div></div>
+<div class="fact"><span>💼</span><div><small>Internship</small>Intern Data Analyst, KNBS</div></div>
+<div class="fact"><span>📍</span><div><small>Location</small>Kirinyaga, Kenya 🇰🇪</div></div>
+</div></div>
+<div class="tl">
+<div class="card"><b>2023</b><h3>🎓 Started Software Engineering</h3><p>Built strong foundations in programming, algorithms, data structures and systems design.</p></div>
+<div class="card"><b>2024</b><h3>🏆 Cisco Cybersecurity</h3><p>First professional certificate: network security, threats, encryption and firewalls.</p></div>
+<div class="card"><b>2024</b><h3>🤖 Entered AI &amp; data</h3><p>Self-taught Python, ML and data science through Kaggle, DeepLearning.AI and fast.ai.</p></div>
+<div class="card"><b>2025</b><h3>⚡ Hackathons</h3><p>Entering hackathons and building AI projects with real impact in mind.</p></div>
+<div class="card"><b>2026 →</b><h3>📊 KNBS Data Analyst Intern</h3><p>Now a 3rd-year student and intern data analyst at the Kenya National Bureau of Statistics, working with real-world data.</p></div>
+</div></div></section>
+
+<section id="skills"><div class="wrap rv">
+<span class="eyebrow">Technical skills</span>
+<h2 class="title">My technical <em>arsenal.</em></h2>
+<p class="lead">A growing stack built through coursework, self-study, certifications and real projects, all pointed at AI and data.</p>
+<div class="sk" id="sk"></div>
+<h2 class="title" style="margin-top:64px;font-size:clamp(30px,4vw,44px)">Currently <em>learning</em></h2>
+<div class="learn">
+<div class="lc"><div>⚡</div>FastAPI</div><div class="lc"><div>🧠</div>TensorFlow</div><div class="lc"><div>⚛️</div>React</div><div class="lc"><div>🔗</div>LangChain</div><div class="lc"><div>🐼</div>Pandas</div><div class="lc"><div>🤖</div>Scikit-Learn</div><div class="lc"><div>🐳</div>Docker</div><div class="lc"><div>☁️</div>Google Cloud</div>
+</div></div></section>
+
+<section id="projects" class="alt"><div class="wrap rv">
+<span class="eyebrow">Portfolio</span>
+<h2 class="title">Things I’ve <em>built.</em></h2>
+<p class="lead">Real projects. Each one solves a problem, teaches me something, or goes after a hackathon win.</p>
+<div class="chips"><button class="chip on" data-f="all">All</button><button class="chip" data-f="prog">In progress</button><button class="chip" data-f="done">Completed</button></div>
+<div class="grid">
+<div class="card"><div class="top">🧠</div><span class="st prog">● In progress</span><h3>AI Study Assistant</h3><p>A chatbot that reads lecture notes and PDFs, then answers student questions with LLM APIs. Born from a real need at Kirinyaga University.</p><div class="tags"><span>Python</span><span>NLP</span><span>FastAPI</span><span>LangChain</span></div><a class="more" href="https://github.com/Calwachira" target="_blank" rel="noopener">View on GitHub →</a></div>
+<div class="card"><div class="top">📈</div><span class="st prog">● In progress</span><h3>AI Data Dashboard</h3><p>An analytics dashboard where AI explains data insights in plain English for non-technical decision makers.</p><div class="tags"><span>Python</span><span>SQL</span><span>Streamlit</span></div><a class="more" href="https://github.com/Calwachira" target="_blank" rel="noopener">GitHub →</a></div>
+<div class="card"><div class="top">🔐</div><span class="st done">✓ Completed</span><h3>Network Security Scanner</h3><p>A basic vulnerability scanner that checks for open ports and common misconfigurations, built from my Cisco course.</p><div class="tags"><span>Python</span><span>Linux</span><span>Networking</span></div><a class="more" href="https://github.com/Calwachira" target="_blank" rel="noopener">GitHub →</a></div>
+<div class="card"><div class="top">💼</div><span class="st done">✓ Completed</span><h3>This portfolio</h3><p>A personal portfolio in pure HTML, CSS and JavaScript, with colour themes, animations and an interactive UI.</p><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div><a class="more" href="https://github.com/Calwachira" target="_blank" rel="noopener">GitHub →</a></div>
+</div></div></section>
+
+<section class="cd"><div class="wrap rv">
+<h2 class="title">Next hackathon starts in</h2>
+<p class="lead">Want to team up or offer an internship? Reach out before the clock runs out.</p>
+<div class="tm"><div class="tb"><span id="d">30</span><p>Days</p></div><div class="tb"><span id="h">00</span><p>Hours</p></div><div class="tb"><span id="m">00</span><p>Minutes</p></div><div class="tb"><span id="s">00</span><p>Seconds</p></div></div>
+<a href="#contact" class="btn">Team up with me</a>
+</div></section>
+
+<section id="highlights"><div class="wrap rv">
+<span class="eyebrow">Highlights</span>
+<h2 class="title">My journey <em>so far.</em></h2>
+<p class="lead">Hover over a tile for a peek. Click it for the full story.</p>
+<div class="grid gal">
+<div class="gi" tabindex="0"><span>🏆</span><div class="ov"><p>Cisco Cybersecurity</p><small>Introduction to Cybersecurity · 2024</small></div></div>
+<div class="gi" tabindex="0"><span>🧠</span><div class="ov"><p>AI Study Assistant</p><small>RAG pipeline in progress</small></div></div>
+<div class="gi" tabindex="0"><span>🔎</span><div class="ov"><p>Security Scanner</p><small>Open ports and misconfigurations</small></div></div>
+<div class="gi" tabindex="0"><span>📈</span><div class="ov"><p>AI Data Dashboard</p><small>Insights in plain English</small></div></div>
+<div class="gi" tabindex="0"><span>📊</span><div class="ov"><p>KNBS Internship</p><small>Intern Data Analyst · 2026</small></div></div>
+<div class="gi" tabindex="0"><span>⚡</span><div class="ov"><p>Hackathon season</p><small>MLH and local events</small></div></div>
+</div></div></section>
+
+<section id="contact" class="alt"><div class="wrap rv">
+<span class="eyebrow">Get in touch</span>
+<h2 class="title">Let’s <em>connect.</em></h2>
+<p class="lead">Recruiter, developer or collaborator? I’m interning at KNBS and open to collaborations, hackathon teams and future roles in AI, data science and software engineering. I reply within 24 hours.</p>
+<div class="cg">
+<div class="card" style="padding:32px">
+<div class="ci"><div class="ic">📧</div><div><small>Email</small><a href="mailto:wachiracaleb908@gmail.com">wachiracaleb908@gmail.com</a></div></div>
+<div class="ci"><div class="ic">📱</div><div><small>Call me</small><a href="tel:+254794262504">+254 794 262 504</a></div></div>
+<div class="ci"><div class="ic">🐙</div><div><small>GitHub</small><a href="https://github.com/Calwachira" target="_blank" rel="noopener">github.com/Calwachira</a></div></div>
+<div class="ci"><div class="ic">📍</div><div><small>Based in</small><a href="https://www.google.com/maps/search/?api=1&query=Kirinyaga+University" target="_blank" rel="noopener">Kirinyaga, Kenya – get directions</a></div></div>
+<div class="quick"><b>⚡ Quick response guarantee.</b> I check messages every morning and evening, so expect a reply within 24 hours. Open to remote work and relocation.</div>
+</div>
+<form class="card" id="cf" novalidate style="padding:32px">
+<div class="row"><div class="f" id="fn"><label for="name">Your name *</label><input id="name" autocomplete="name"><div class="err">Please enter your name.</div></div>
+<div class="f"><label for="phone">Phone / WhatsApp</label><input id="phone" type="tel" autocomplete="tel"></div></div>
+<div class="row"><div class="f"><label for="email">Email</label><input id="email" type="email" autocomplete="email"></div>
+<div class="f"><label for="subj">Subject</label><select id="subj"><option>Internship opportunity</option><option>Hackathon collaboration</option><option>Project collaboration</option><option>Portfolio feedback</option><option>Just saying hi</option><option>Other</option></select></div></div>
+<div class="f" id="fm"><label for="msg">Your message *</label><textarea id="msg"></textarea><div class="err">Please write a message.</div></div>
+<button class="btn" type="submit">Send message ✦</button>
+<div class="ok" id="ok">Thanks! Your email app should open with the message ready. Press send and I’ll reply within 24 hours.</div>
+</form>
+</div></div></section>
+</main>
+
+<footer><div class="wrap fi">
+<p>© 2026 Caleb Wachira · Kirinyaga, Kenya 🇰🇪</p>
+<div class="soc">
+<a href="https://github.com/Calwachira" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.4c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.52-1.33-1.28-1.69-1.28-1.69-1.04-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.82 1.19 3.08 0 4.42-2.69 5.39-5.25 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg></a>
+<a href="mailto:wachiracaleb908@gmail.com" aria-label="Email"><svg viewBox="0 0 24 24"><path d="M3 5h18a1 1 0 0 1 1 1v12a1 1 0 0 1-1 1H3a1 1 0 0 1-1-1V6a1 1 0 0 1 1-1zm9 7.2L4.5 7v.1L12 13l7.5-5.9V7zM4 17h16V9.4l-8 6.3-8-6.3z"/></svg></a>
+<a href="tel:+254794262504" aria-label="Phone"><svg viewBox="0 0 24 24"><path d="M6.6 10.8a15 15 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.6a1 1 0 0 1-.25 1z"/></svg></a>
+</div></div></footer>
+
+<button id="nv-l" type="button" aria-label="Chat with Nova, Caleb's assistant" aria-expanded="false" aria-controls="nv-p"><span class="nv-av" aria-hidden="true">N</span></button>
+<div id="nv-t" hidden>👋 Hi, I’m <b>Nova</b>. Ask me anything about Caleb!</div>
+<div id="nv-p" role="dialog" aria-label="Nova, Caleb's personal assistant" hidden>
+<div class="nv-h"><span class="nv-av" aria-hidden="true">N</span><div><strong>Nova</strong><small><i></i>Caleb’s personal assistant</small></div><button id="nv-x" type="button" aria-label="Close chat">✕</button></div>
+<div id="nv-m" role="log" aria-live="polite" aria-label="Conversation with Nova"></div>
+<div id="nv-c"></div>
+<form id="nv-f" autocomplete="off"><input id="nv-i" type="text" placeholder="Ask Nova about Caleb…" aria-label="Message Nova" maxlength="200"><button type="submit" aria-label="Send message">➤</button></form>
+</div>
+
+<script>
+(function(){
+var TARGET=Date.now()+30*864e5; /* change to your next hackathon date, e.g. new Date('2027-02-14T09:00:00+03:00') */
+var root=document.documentElement,$=function(i){return document.getElementById(i)};
+function ls(k,v){try{if(v===undefined)return localStorage.getItem(k);localStorage.setItem(k,v)}catch(e){return null}}
+/* accent + mode */
+function setAccent(a){root.dataset.accent=a;ls('cw_accent',a);document.querySelectorAll('.dot').forEach(function(b){b.classList.toggle('on',b.dataset.accent===a)})}
+var light=function(){return root.dataset.mode==='light'};
+function setMode(m){if(m==='light')root.dataset.mode='light';else root.removeAttribute('data-mode');$('mode').textContent=m==='light'?'🌙':'☀️';ls('cw_mode',m)}
+setAccent(ls('cw_accent')||'violet');setMode(ls('cw_mode')||'dark');
+document.querySelectorAll('.dot').forEach(function(b){b.onclick=function(){setAccent(b.dataset.accent)}});
+$('mode').onclick=function(){setMode(light()?'dark':'light')};
+/* nav */
+var links=$('links');$('burger').onclick=function(){links.classList.toggle('open')};
+links.onclick=function(e){if(e.target.tagName==='A')links.classList.remove('open')};
+var secs=[].slice.call(document.querySelectorAll('main section[id]')),navA=[].slice.call(links.querySelectorAll('a'));
+addEventListener('scroll',function(){var y=scrollY+120,cur='home';secs.forEach(function(s){if(s.offsetTop<=y)cur=s.id});if(cur==='what')cur='home';
+navA.forEach(function(a){a.classList.toggle('on',a.getAttribute('href')==='#'+cur)})},{passive:true});
+/* marquee */
+var words=['KNBS Intern','Data Analyst','3rd-Year Student','Python Developer','AI Builder','SQL','Cisco Certified','Hackathon Ready','Linux User','Open Source','Kirinyaga University','Kenya 🇰🇪'],h='';
+for(var r=0;r<2;r++)words.forEach(function(w){h+='<span><b>✦</b>'+w+'</span>'});$('mt').innerHTML=h;
+/* typing */
+var ph=['Intern Data Analyst','KNBS Intern','Software Engineering Student','AI Builder','Hackathon Competitor'],pi=0,ci=0,del=false,te=$('typed');
+(function type(){var w=ph[pi];if(!del){te.textContent=w.slice(0,++ci);if(ci===w.length){del=true;return setTimeout(type,1800)}}else{te.textContent=w.slice(0,--ci);if(ci===0){del=false;pi=(pi+1)%ph.length}}setTimeout(type,del?50:80)})();
+/* skills */
+var S=[['Python','🐍',85,'Programming language','Strong'],['SQL','🗄️',80,'Database & querying','Strong'],['Git & GitHub','⚙️',78,'Version control','Strong'],['Linux','🐧',72,'Operating system','Intermediate'],['Machine Learning','🤖',55,'AI & ML','Learning'],['Data Analysis','📊',65,'Data science','Intermediate'],['Cybersecurity','🔐',60,'Security','Intermediate'],['AI APIs','⚡',62,'AI integration','Intermediate']];
+$('sk').innerHTML=S.map(function(s){return '<div class="card"><div class="sh"><div style="display:flex;gap:12px;align-items:center"><div class="ic">'+s[1]+'</div><div><strong>'+s[0]+'</strong><small>'+s[3]+' · '+s[4]+'</small></div></div><div class="pc">'+s[2]+'%</div></div><div class="bar"><i style="--w:'+s[2]+'%" data-w="'+s[2]+'%"></i></div></div>'}).join('');
+/* reveal, bars, stat counters */
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(!e.isIntersecting)return;e.target.classList.add('in');e.target.querySelectorAll('.bar i').forEach(function(b){b.style.width=b.dataset.w});io.unobserve(e.target)})},{threshold:.1});
+document.querySelectorAll('.rv').forEach(function(el){io.observe(el)});
+document.querySelectorAll('[data-n]').forEach(function(el){var n=+el.dataset.n,plain=el.hasAttribute('data-plain'),i=0,t=setInterval(function(){i++;el.innerHTML=Math.round(n*i/30)+(i>=30&&!plain?'<u>+</u>':'');if(i>=30)clearInterval(t)},45)});
+/* countdown */
+function tick(){var x=Math.max(0,TARGET-Date.now()),p=function(n){return String(n).padStart(2,'0')};
+$('d').textContent=Math.floor(x/864e5);$('h').textContent=p(Math.floor(x%864e5/36e5));$('m').textContent=p(Math.floor(x%36e5/6e4));$('s').textContent=p(Math.floor(x%6e4/1e3))}
+tick();setInterval(tick,1000);
+/* hero parallax */
+var blob=document.querySelector('.blob');addEventListener('scroll',function(){if(scrollY<900)blob.style.marginTop=(scrollY*.25)+'px'},{passive:true});
+/* contact form */
+$('cf').addEventListener('submit',function(e){e.preventDefault();
+var n=$('name').value.trim(),m=$('msg').value.trim();
+$('fn').classList.toggle('bad',!n);$('fm').classList.toggle('bad',!m);if(!n||!m)return;
+var body='Name: '+n+'\nPhone: '+$('phone').value+'\nEmail: '+$('email').value+'\n\n'+m;
+modal('🚀','Message ready!','Your email app should open with the message. Press send and I’ll reply within 24 hours.');confetti();
+location.href='mailto:wachiracaleb908@gmail.com?subject='+encodeURIComponent($('subj').value+' – '+n)+'&body='+encodeURIComponent(body);
+$('cf').reset()});
+/* progress bar, back to top, nav shadow */
+var bar=$('bar'),tp=$('top'),nv=document.querySelector('nav');
+addEventListener('scroll',function(){var hh=document.documentElement.scrollHeight-innerHeight;bar.style.width=(hh>0?scrollY/hh*100:0)+'%';tp.classList.toggle('show',scrollY>600);nv.classList.toggle('s',scrollY>40)},{passive:true});
+tp.onclick=function(){scrollTo({top:0,behavior:'smooth'})};
+var calm=matchMedia('(prefers-reduced-motion: reduce)').matches,fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+/* popup + confetti */
+function modal(ic,t,p){$('box').innerHTML='<div class="big">'+ic+'</div><h3>'+t+'</h3><p>'+p+'</p><button type="button" id="mc">Close</button>';$('mo').classList.add('show');$('mc').focus()}
+function closeM(){$('mo').classList.remove('show')}
+$('mo').onclick=function(e){if(e.target===this||e.target.id==='mc')closeM()};
+addEventListener('keydown',function(e){if(e.key==='Escape')closeM()});
+function confetti(){if(calm)return;var c=['#B4FF00','#A855F7','#22D3EE','#FF6B35','#ffffff'];for(var i=0;i<70;i++){var d=document.createElement('i');d.className='cnf';d.style.cssText='left:'+Math.random()*100+'vw;background:'+c[i%5]+';animation-duration:'+(2+Math.random()*2.5)+'s;animation-delay:'+Math.random()*.6+'s;border-radius:'+(i%3?'2px':'50%');document.body.appendChild(d);setTimeout(d.remove.bind(d),5500)}}
+/* gallery click */
+document.querySelectorAll('.gi').forEach(function(g){var open=function(){modal(g.querySelector('span').textContent,g.querySelector('.ov p').textContent,g.querySelector('.ov small').textContent)};g.onclick=open;g.onkeydown=function(e){if(e.key==='Enter')open()}});
+/* project filter */
+var pcs=[].slice.call(document.querySelectorAll('#projects .grid .card'));
+document.querySelectorAll('.chip').forEach(function(c){c.onclick=function(){document.querySelectorAll('.chip').forEach(function(x){x.classList.toggle('on',x===c)});pcs.forEach(function(k){var s=k.querySelector('.st').classList.contains('prog')?'prog':'done',show=c.dataset.f==='all'||c.dataset.f===s;k.classList.toggle('hide',!show);if(show){k.classList.remove('pop');void k.offsetWidth;k.classList.add('pop')}})}});
+/* button ripple */
+document.addEventListener('click',function(e){var b=e.target.closest('.btn');if(!b)return;var r=b.getBoundingClientRect(),s=Math.max(r.width,r.height),d=document.createElement('span');d.className='rip';d.style.cssText='width:'+s+'px;height:'+s+'px;left:'+(e.clientX-r.left-s/2)+'px;top:'+(e.clientY-r.top-s/2)+'px';b.appendChild(d);setTimeout(function(){d.remove()},600)});
+/* 3D card tilt */
+if(fine&&!calm)document.querySelectorAll('.card:not(#cf)').forEach(function(c){c.classList.add('tilt');c.addEventListener('mousemove',function(e){var r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(800px) rotateX('+(-y*8)+'deg) rotateY('+(x*8)+'deg) translateY(-9px)'});c.addEventListener('mouseleave',function(){c.style.transform=''})});
+/* hero particles that react to the mouse */
+var cv=$('pc');
+if(cv&&!calm){var cx=cv.getContext('2d'),P=[],W=0,H=0,pm={x:-999,y:-999};
+function rs(){var r=cv.getBoundingClientRect();W=cv.width=r.width;H=cv.height=r.height;P=[];for(var i=0;i<Math.min(70,Math.floor(W/18));i++)P.push({x:Math.random()*W,y:Math.random()*H,vx:(Math.random()-.5)*.5,vy:(Math.random()-.5)*.5})}
+rs();addEventListener('resize',rs);
+cv.parentNode.addEventListener('mousemove',function(e){var r=cv.getBoundingClientRect();pm.x=e.clientX-r.left;pm.y=e.clientY-r.top});
+(function dr(){requestAnimationFrame(dr);if(scrollY>innerHeight*1.3)return;cx.clearRect(0,0,W,H);var col=getComputedStyle(root).getPropertyValue('--pl').trim()||'#A855F7';cx.fillStyle=col;cx.strokeStyle=col;
+for(var i=0;i<P.length;i++){var a=P[i];a.x+=a.vx;a.y+=a.vy;if(a.x<0||a.x>W)a.vx*=-1;if(a.y<0||a.y>H)a.vy*=-1;
+var dx=a.x-pm.x,dy=a.y-pm.y,dm=Math.sqrt(dx*dx+dy*dy)||1;if(dm<120){a.x+=dx/dm*1.5;a.y+=dy/dm*1.5}
+cx.globalAlpha=.7;cx.beginPath();cx.arc(a.x,a.y,2,0,6.3);cx.fill();
+for(var j=i+1;j<P.length;j++){var b=P[j],ex=a.x-b.x,ey=a.y-b.y,d=ex*ex+ey*ey;if(d<14000){cx.globalAlpha=(1-d/14000)*.35;cx.beginPath();cx.moveTo(a.x,a.y);cx.lineTo(b.x,b.y);cx.stroke()}}}})()}
+/* cursor */
+var cu=$('cur'),rg=$('ring'),mx=0,my=0,rx=0,ry=0;
+if(matchMedia('(hover:hover) and (pointer:fine)').matches){
+document.addEventListener('mousemove',function(e){mx=e.clientX;my=e.clientY});
+(function a(){rx+=(mx-rx)*.15;ry+=(my-ry)*.15;cu.style.left=mx+'px';cu.style.top=my+'px';rg.style.left=rx+'px';rg.style.top=ry+'px';requestAnimationFrame(a)})();
+document.addEventListener('mouseover',function(e){document.body.classList.toggle('hov',!!e.target.closest('a,button,.card,input,select,textarea'))})}
+/* Nova: Caleb's personal assistant (runs fully in the browser, answers from this site's content) */
+var nvP=$('nv-p'),nvM=$('nv-m'),nvI=$('nv-i'),nvL=$('nv-l'),nvC=$('nv-c'),nvT=$('nv-t'),nvBusy=false,nvGreeted=false;
+var DEF=['What does Caleb do at KNBS?','What are his skills?','Show me his projects','How can I contact him?'];
+function esc(t){return t.replace(/[&<>"]/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]})}
+function nvAdd(cls,h){var d=document.createElement('div');d.className='nv-b '+cls;d.innerHTML=h;nvM.appendChild(d);nvM.scrollTop=nvM.scrollHeight;return d}
+function nvChips(list){nvC.innerHTML='';(list||DEF).forEach(function(t){var b=document.createElement('button');b.type='button';b.className='nv-chip';b.textContent=t;b.onclick=function(){nvAsk(t)};nvC.appendChild(b)})}
+function nvOpen(){nvP.hidden=false;nvT.hidden=true;nvL.setAttribute('aria-expanded','true');
+if(!nvGreeted){nvGreeted=true;nvAdd('n','Hey there! 👋 I’m <b>Nova</b>, Caleb’s personal assistant. Ask me about his <b>KNBS internship</b>, skills, projects, or how to reach him.');nvChips()}
+setTimeout(function(){nvI.focus()},50)}
+function nvClose(){if(nvP.hidden)return;nvP.hidden=true;nvL.setAttribute('aria-expanded','false');nvL.focus()}
+nvL.onclick=function(){nvP.hidden?nvOpen():nvClose()};
+$('nv-x').onclick=nvClose;
+addEventListener('keydown',function(e){if(e.key==='Escape')nvClose()});
+nvM.addEventListener('click',function(e){var a=e.target.closest('a');if(a&&(a.getAttribute('href')||'').charAt(0)==='#'&&innerWidth<640)nvClose()});
+$('nv-f').addEventListener('submit',function(e){e.preventDefault();var v=nvI.value;nvI.value='';nvAsk(v)});
+setTimeout(function(){if(nvP.hidden&&!nvGreeted){nvT.hidden=false;setTimeout(function(){nvT.hidden=true},7000)}},5000);
+function nvAsk(q){q=q.trim();if(!q||nvBusy)return;nvAdd('u',esc(q));nvBusy=true;var t=nvAdd('n typing','<span></span><span></span><span></span>');
+setTimeout(function(){t.remove();var r=nvAnswer(q);nvAdd('n',r.a);if(r.act)r.act();nvChips(r.next);nvBusy=false;nvI.focus()},calm?0:450+Math.random()*350)}
+var SEC={home:'home',about:'about',skills:'skills',projects:'projects',highlights:'highlights',contact:'contact'};
+function skillList(){return '<ul>'+S.map(function(s){return '<li><b>'+s[0]+'</b> · '+s[4]+' ('+s[2]+'%)</li>'}).join('')+'</ul>'}
+var KB=[
+[/\b(thanks|thank you|thx|asante|cheers)\b/,'You’re welcome! 😊 Anything else you’d like to know about Caleb?'],
+[/\b(bye|goodbye|see you|cya|later)\b/,'Thanks for stopping by! If you’d like to work with Caleb, the <a href="#contact">contact form</a> is the quickest way. 👋'],
+[/what can you do|\bhelp\b|\bmenu\b|options/,'I can tell you about Caleb’s <b>KNBS internship</b>, education, skills, projects, certification and hackathons, share his contact details, jump to any section (try “take me to projects”), or switch the site theme (try “go cyan” or “dark mode”).',['KNBS internship','Education','Switch to cyan']],
+[/who are you|your name|\bnova\b|are you (an? )?(ai|bot|robot|real|human)|what are you/,'I’m <b>Nova</b>, Caleb’s personal assistant on this portfolio. I’m a built-in assistant, not a person, and I only know what’s on this site. For anything else, Caleb replies to messages within 24 hours.',DEF],
+[/knbs|bureau|statistic|intern(ship)?|data analyst/,'Caleb is currently an <b>Intern Data Analyst at the Kenya National Bureau of Statistics (KNBS)</b> while in his 3rd year of Software Engineering. It’s a natural fit with his Python, SQL and data analysis skills. For the finer details of his role, he’d be happy to chat: <a href="#contact">get in touch</a>.',['What are his skills?','Education','How can I contact him?']],
+[/univers|school|degree|educat|study|studying|course|student|kirinyaga|what year|which year|3rd|third/,'Caleb is a <b>3rd-year BSc. Software Engineering</b> student at <b>Kirinyaga University</b>, Kenya (2023 – present). He taught himself Python, ML and data science alongside his coursework.',['KNBS internship','Certifications','His projects']],
+[/skill|tech stack|stack|python|\bsql\b|\bgit\b|linux|tools|good at|languages?|proficien/,function(){return 'Here’s Caleb’s technical toolkit:'+skillList()+'He’s currently learning FastAPI, TensorFlow, React, LangChain, Pandas, Scikit-Learn, Docker and Google Cloud.'},['His projects','KNBS internship','What is he learning?']],
+[/learning|learn|roadmap|next step|studying now/,'Caleb is currently learning <b>FastAPI, TensorFlow, React, LangChain, Pandas, Scikit-Learn, Docker</b> and <b>Google Cloud</b>. All of it is pointed at AI and data work.',['What are his skills?','His projects']],
+[/project|built|build|github|sample|portfolio|study assistant|dashboard|scanner/,'Caleb has built four projects:<ul><li><b>AI Study Assistant</b> (in progress): chatbot that answers questions from lecture notes and PDFs</li><li><b>AI Data Dashboard</b> (in progress): explains data insights in plain English</li><li><b>Network Security Scanner</b>: finds open ports and common misconfigurations</li><li><b>This portfolio</b>: pure HTML, CSS and JavaScript</li></ul>See them in <a href="#projects">Projects</a> or on <a href="https://github.com/Calwachira" target="_blank" rel="noopener">GitHub ↗</a>.',['What are his skills?','Hackathons','How can I contact him?']],
+[/cisco|certif|cyber|security|\bcourse\b/,'Caleb holds a <b>Cisco Introduction to Cybersecurity</b> certificate (2024), covering network security, threats, encryption and firewalls. It led to his Network Security Scanner project.',['His projects','What are his skills?']],
+[/hackathon|team up|competition|compete|\bmlh\b/,'Caleb loves hackathons and is on the lookout for his first wins, mainly through MLH and local events. Want to team up? Use the <a href="#contact">contact form</a> and pick “Hackathon collaboration”.',['How can I contact him?','His projects']],
+[/hire|hiring|available|availab|open to|looking for|opportunit|recruit|job|vacanc/,'Caleb is interning at KNBS and is <b>open to collaborations, hackathon teams and future roles</b> in AI, data science and software engineering, including remote work and relocation. Reach him via <a href="#contact">the contact form</a> or <a href="mailto:wachiracaleb908@gmail.com">email</a>.',['How can I contact him?','What are his skills?']],
+[/contact|email|e-mail|phone|call|reach|whatsapp|number|message|get in touch|talk to/,'You can reach Caleb here:<ul><li>📧 <a href="mailto:wachiracaleb908@gmail.com">wachiracaleb908@gmail.com</a></li><li>📱 <a href="tel:+254794262504">+254 794 262 504</a></li><li>🐙 <a href="https://github.com/Calwachira" target="_blank" rel="noopener">github.com/Calwachira</a></li></ul>He replies within 24 hours.',['Is he open to work?','Where is he based?']],
+[/where|location|based|nairobi|kenya|relocat|remote|live/,'Caleb is based in <b>Kirinyaga, Kenya</b> 🇰🇪 and is open to remote work and relocation.',['KNBS internship','How can I contact him?']],
+[/about|who is caleb|who\'s caleb|introduce|tell me about|bio|mission|caleb/,'<b>Caleb Wachira</b> is a 3rd-year Software Engineering student at Kirinyaga University and an Intern Data Analyst at KNBS. He works where AI, data science and software engineering meet, with a mission to build technology that lifts up Africa and the world.',['KNBS internship','What are his skills?','His projects']],
+[/^(hi|hello|hey|hola|jambo|sasa|habari|yo|good (morning|afternoon|evening))\b/,'Hello! 👋 Great to meet you. What would you like to know about Caleb?']
+];
+function nvAnswer(q){var l=q.toLowerCase();
+var nav=l.match(/\b(go to|take me|jump|navigate|scroll|open|bring me)\b.*\b(home|about|skills|projects|highlights|contact)\b/);
+if(nav){var id=SEC[nav[2]];return{a:'Taking you to <b>'+nav[2]+'</b> ↓',act:function(){var el=$(id);if(el)el.scrollIntoView({behavior:calm?'auto':'smooth'});if(innerWidth<640)nvClose()},next:DEF}}
+if(/\b(dark|light|cyan|violet|purple|theme|colou?r|mode)\b/.test(l)){
+if(/cyan|teal|blue/.test(l))return{a:'Switched to the <b>neon cyan</b> theme 💠',act:function(){setAccent('cyan')},next:['Switch to violet','Dark mode']};
+if(/violet|purple/.test(l))return{a:'Switched to the <b>electric violet</b> theme 💜',act:function(){setAccent('violet')},next:['Switch to cyan','Light mode']};
+if(/\blight\b/.test(l))return{a:'Light mode on ☀️',act:function(){setMode('light')},next:['Dark mode','Switch to cyan']};
+if(/\bdark\b/.test(l))return{a:'Dark mode on 🌙',act:function(){setMode('dark')},next:['Light mode','Switch to cyan']};
+return{a:'I can switch the look for you. Try “go cyan”, “go violet”, “light mode” or “dark mode”.',next:['Switch to cyan','Switch to violet','Light mode']}}
+for(var i=0;i<KB.length;i++){if(KB[i][0].test(l)){var a=KB[i][1];return{a:typeof a==='function'?a():a,next:KB[i][2]}}}
+return{a:'Hmm, I’m not sure about that one. 🤔 I know about Caleb’s <b>KNBS internship, education, skills, projects, certification, hackathons</b> and <b>contact details</b>. Try one of these, or <a href="#contact">message Caleb directly</a>.',next:DEF}}
+setTimeout(function(){var l=$('loader');if(l)l.style.display='none'},2200);
+})();
+</script>
+</body>
+</html>
